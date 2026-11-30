@@ -1,4 +1,15 @@
 {
-  "produtos": [],
+  "produtos": [
+    {
+      "nome": "cadeira",
+      "preço": "111",
+      "id": "fFWyABDaXIg"
+    },
+    {
+      "nome": "mesa",
+      "preço": "222",
+      "id": "DDFzR9HXpeE"
+    }
+  ],
   "$schema": "./node_modules/json-server/schema.json"
 }
