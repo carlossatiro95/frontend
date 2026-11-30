@@ -1,0 +1,25 @@
+{
+  "produtos": [
+    {
+      "nome": "Teclado",
+      "preço": "11111",
+      "id": "xm2-vk4dyUk"
+    },
+    {
+      "nome": "Mouse",
+      "preço": "22222",
+      "id": "_A2NhwubBxM"
+    },
+    {
+      "nome": "Cadeira",
+      "preço": "55555",
+      "id": "Okm_S5Cbj1U"
+    },
+    {
+      "nome": "qwqwq",
+      "preço": "777787",
+      "id": "cTjDADvRN14"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
